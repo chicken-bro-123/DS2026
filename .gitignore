@@ -1,0 +1,5 @@
+*.o *.obj *.d *.ilk *.pdb *.exe *.dll *.so *.a *.lib
+build/ Debug/ Release/ .vs/
+*.sln *.vcxproj *.vcxproj.user
+exp/*/data/
+*.txt
