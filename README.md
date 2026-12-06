@@ -14,3 +14,13 @@ g++ -std=c++17 mystl/stack.hpp exp/exp1/main.cpp -o exp1
 3. 交互输入，输入 exit 退出
 
 自制容器：mystl::Stack
+
+## 实验二 Huffman文本编解码
+**自制数据结构**
+- mystl/binary_tree.hpp   Huffman树结点与树销毁函数
+- mystl/priority_queue.hpp 完全二叉最小堆（优先级队列）
+- mystl/bitmap.hpp        自编位图BitMap，存储比特流
+
+编译命令（仓库根目录执行）
+```bash
+g++ -std=c++17 mystl/binary_tree.hpp mystl/priority_queue.hpp mystl/bitmap.hpp exp/exp2/main.cpp -o exp2
