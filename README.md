@@ -24,3 +24,19 @@ g++ -std=c++17 mystl/stack.hpp exp/exp1/main.cpp -o exp1
 编译命令（仓库根目录执行）
 ```bash
 g++ -std=c++17 mystl/binary_tree.hpp mystl/priority_queue.hpp mystl/bitmap.hpp exp/exp2/main.cpp -o exp2
+
+实验三 校园导航系统
+自制数据结构
+- mystl/graph.hpp 邻接矩阵图结构，支持封路、恢复道路
+- mystl/queue.hpp 自编队列，用于BFS求最少路段
+
+编译命令（仓库根目录执行）
+g++ -std=c++17 mystl/graph.hpp mystl/queue.hpp exp/exp3/main.cpp -o exp3
+
+运行：./exp3
+
+功能：
+1. BFS 查询两点之间最少路段路径
+2. Dijkstra 算法查询最短距离路径，支持经停点
+3. close / open 命令关闭、恢复双向道路
+4. 错误处理：无效编号、起点终点相同、不可达判断
